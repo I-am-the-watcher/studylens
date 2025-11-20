@@ -1,0 +1,7 @@
+{
+  "name": "Studylens",
+  "description": "An AI-powered study assistant that transforms textbook photos and notes into interactive flashcards, quizzes, and summaries using Google Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
